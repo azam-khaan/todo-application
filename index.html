@@ -4,17 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
+  <header class="page-header">
     <h1>My Daily Tasks</h1>
     <p>Organize and track your daily tasks.</p>
   </header>
 
-  <main>
-    <section aria-labelledby="add-task-heading">
+  <main class="container">
+    <section class="card" aria-labelledby="add-task-heading">
       <h2 id="add-task-heading">Add a New Task</h2>
-      <form>
+      <form class="task-form">
         <div>
           <label for="task-title">Task Title</label>
           <input type="text" id="task-title" name="task-title" placeholder="Enter task title">
@@ -31,59 +32,59 @@
             <option value="high">High</option>
           </select>
         </div>
-        <button type="submit">Add Task</button>
+        <button type="submit" class="add-btn">Add Task</button>
       </form>
     </section>
 
-    <section aria-labelledby="task-list-heading">
+    <section class="card" aria-labelledby="task-list-heading">
       <h2 id="task-list-heading">Task List</h2>
-      <nav aria-label="Task filters">
-        <button type="button">All</button>
-        <button type="button">Active</button>
-        <button type="button">Completed</button>
+      <nav class="filters" aria-label="Task filters">
+        <button type="button" class="filter-btn active">All</button>
+        <button type="button" class="filter-btn">Active</button>
+        <button type="button" class="filter-btn">Completed</button>
       </nav>
 
-      <ul>
-        <li>
+      <ul class="task-list">
+        <li class="task-item">
           <label><input type="checkbox"> Complete HTML exercise</label>
-          <span>High</span>
+          <span class="priority high">High</span>
           <time datetime="2026-12-25">25 Dec 2026</time>
-          <button type="button">Edit</button>
-          <button type="button">Delete</button>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
         </li>
-        <li>
+        <li class="task-item">
           <label><input type="checkbox"> Revise CSS flexbox</label>
-          <span>Medium</span>
+          <span class="priority medium">Medium</span>
           <time datetime="2026-12-26">26 Dec 2026</time>
-          <button type="button">Edit</button>
-          <button type="button">Delete</button>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
         </li>
-        <li>
-          <label><input type="checkbox" checked> <span>Submit GitHub repository link</span></label>
-          <span>High</span>
+        <li class="task-item">
+          <label class="completed"><input type="checkbox" checked> <span>Submit GitHub repository link</span></label>
+          <span class="priority high">High</span>
           <time datetime="2026-12-24">24 Dec 2026</time>
-          <button type="button">Edit</button>
-          <button type="button">Delete</button>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
         </li>
-        <li>
+        <li class="task-item">
           <label><input type="checkbox"> Read JavaScript notes</label>
-          <span>Low</span>
+          <span class="priority low">Low</span>
           <time datetime="2026-12-27">27 Dec 2026</time>
-          <button type="button">Edit</button>
-          <button type="button">Delete</button>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
         </li>
-        <li>
-          <label><input type="checkbox" checked> <span>Practice Git commands</span></label>
-          <span>Medium</span>
+        <li class="task-item">
+          <label class="completed"><input type="checkbox" checked> <span>Practice Git commands</span></label>
+          <span class="priority medium">Medium</span>
           <time datetime="2026-12-23">23 Dec 2026</time>
-          <button type="button">Edit</button>
-          <button type="button">Delete</button>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
         </li>
       </ul>
     </section>
   </main>
 
-  <footer>
+  <footer class="page-footer">
     <p>My Daily Tasks - Static Todo Application</p>
   </footer>
 </body>
