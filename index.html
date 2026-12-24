@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+</head>
+<body>
+  <header>
+    <h1>My Daily Tasks</h1>
+    <p>Organize and track your daily tasks.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="add-task-heading">
+      <h2 id="add-task-heading">Add a New Task</h2>
+      <form>
+        <div>
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" name="task-title" placeholder="Enter task title">
+        </div>
+        <div>
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date" name="due-date">
+        </div>
+        <div>
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="task-list-heading">
+      <h2 id="task-list-heading">Task List</h2>
+      <nav aria-label="Task filters">
+        <button type="button">All</button>
+        <button type="button">Active</button>
+        <button type="button">Completed</button>
+      </nav>
+
+      <ul>
+        <li>
+          <label><input type="checkbox"> Complete HTML exercise</label>
+          <span>High</span>
+          <time datetime="2026-12-25">25 Dec 2026</time>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+        <li>
+          <label><input type="checkbox"> Revise CSS flexbox</label>
+          <span>Medium</span>
+          <time datetime="2026-12-26">26 Dec 2026</time>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+        <li>
+          <label><input type="checkbox" checked> <span>Submit GitHub repository link</span></label>
+          <span>High</span>
+          <time datetime="2026-12-24">24 Dec 2026</time>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+        <li>
+          <label><input type="checkbox"> Read JavaScript notes</label>
+          <span>Low</span>
+          <time datetime="2026-12-27">27 Dec 2026</time>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+        <li>
+          <label><input type="checkbox" checked> <span>Practice Git commands</span></label>
+          <span>Medium</span>
+          <time datetime="2026-12-23">23 Dec 2026</time>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>My Daily Tasks - Static Todo Application</p>
+  </footer>
+</body>
+</html>
